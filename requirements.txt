@@ -1,0 +1,19 @@
+# Smart Radio Spectrum Visualizer — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Web UI ──────────────────────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── Scientific computing ────────────────────────────────────────────────────
+numpy>=1.24.0
+scipy>=1.11.0
+
+# ── Plotting ────────────────────────────────────────────────────────────────
+plotly>=5.18.0
+
+# ── Data handling ───────────────────────────────────────────────────────────
+pandas>=2.0.0
+
+# ── Report generation (optional but recommended) ────────────────────────────
+reportlab>=4.0.4        # PDF export
+kaleido>=0.2.1          # PNG graph export (requires separate install on some systems)
