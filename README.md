@@ -1,6 +1,12 @@
 # 📡 Smart Radio Spectrum Visualizer
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://smart-radio-spectrum-visualizer-njnp7qg4ccrildjayimh74.streamlit.app)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 An interactive engineering dashboard for simulating, analysing, and visualising radio spectrum allocation and analog communication systems — built with Python, Streamlit, NumPy, SciPy, and Plotly.
+
+> 🚀 **Live App: [https://smart-radio-spectrum-visualizer-njnp7qg4ccrildjayimh74.streamlit.app](https://smart-radio-spectrum-visualizer-njnp7qg4ccrildjayimh74.streamlit.app)**
 
 ---
 
